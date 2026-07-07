@@ -1,6 +1,6 @@
 <h1 align="center">I'm Abdelrahman Seif</h1>
 
-<h2 align="center">Software Engineer | Node.js Developer</h2>
+<h2 align="center">Software Engineer</h2>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=abdelrahman-seif&style=flat&color=0e75b6" alt="Profile Views" />
